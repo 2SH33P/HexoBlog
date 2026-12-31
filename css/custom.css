@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "Tinos";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://registry.npmmirror.com/@fontsource/tinos/6.0.2/files/files/tinos-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Tinos";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://registry.npmmirror.com/@fontsource/tinos/6.0.2/files/files/tinos-latin-400-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Tinos";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://registry.npmmirror.com/@fontsource/tinos/6.0.2/files/files/tinos-latin-700-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Tinos";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://registry.npmmirror.com/@fontsource/tinos/6.0.2/files/files/tinos-latin-700-italic.woff2") format("woff2");
+}
